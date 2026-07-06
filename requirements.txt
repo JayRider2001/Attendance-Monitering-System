@@ -1,0 +1,8 @@
+wheel
+numpy==1.24.1
+pandas==1.5.3
+opencv-contrib-python
+cmake
+dlib
+face_recognition
+streamlit
